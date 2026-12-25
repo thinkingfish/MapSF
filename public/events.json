@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:30:19.540Z",
+  "generatedAt": "2026-12-25T19:18:17.010Z",
   "sources": [
     {
       "id": "festivity-autumn-moon",
@@ -9,11 +9,11 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24"
+          "2026-12-25"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -23,11 +23,11 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24"
+          "2026-12-25"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -37,11 +37,11 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24"
+          "2026-12-25"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -51,11 +51,11 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24"
+          "2026-12-25"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -65,11 +65,11 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24"
+          "2026-12-25"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -79,15 +79,15 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-26",
           "2026-12-29",
           "2026-12-31"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
-      "eventCount": 4
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
+      "eventCount": 3
     },
     {
       "id": "market-alemany",
@@ -96,12 +96,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-26"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -111,11 +111,11 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24"
+          "2026-12-25"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -125,13 +125,13 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-27",
           "2026-12-30"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 2
     },
     {
@@ -141,12 +141,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-27"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -156,12 +156,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-27"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -171,12 +171,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-27"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -186,12 +186,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-26"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -201,12 +201,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-27"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -216,11 +216,11 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24"
+          "2026-12-25"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -230,12 +230,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-26"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -245,12 +245,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-27"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -260,12 +260,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-27"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -275,12 +275,12 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
+          "2026-12-25",
           "2026-12-26"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 1
     },
     {
@@ -290,11 +290,11 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24"
+          "2026-12-25"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -317,7 +317,6 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
@@ -346,18 +345,14 @@
           "2027-01-19",
           "2027-01-20",
           "2027-01-21",
-          "2027-01-22"
+          "2027-01-22",
+          "2027-01-23"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
-      "eventCount": 714,
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
+      "eventCount": 742,
       "cancelledInstances": [
-        {
-          "id": "sfpl:168435-sfpl.org",
-          "startAt": "2026-12-25T00:30:00Z",
-          "endAt": "2026-12-25T01:30:00Z"
-        },
         {
           "id": "sfpl:162218-sfpl.org",
           "startAt": "2026-12-26T18:00:00Z",
@@ -432,7 +427,6 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
@@ -461,11 +455,12 @@
           "2027-01-19",
           "2027-01-20",
           "2027-01-21",
-          "2027-01-22"
+          "2027-01-22",
+          "2027-01-23"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
       "eventCount": 0
     },
     {
@@ -475,7 +470,6 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
@@ -504,12 +498,13 @@
           "2027-01-19",
           "2027-01-20",
           "2027-01-21",
-          "2027-01-22"
+          "2027-01-22",
+          "2027-01-23"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
-      "eventCount": 748
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
+      "eventCount": 774
     },
     {
       "id": "mission-local",
@@ -518,7 +513,6 @@
       "status": "ok",
       "coverage": {
         "dates": [
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
@@ -547,12 +541,13 @@
           "2027-01-19",
           "2027-01-20",
           "2027-01-21",
-          "2027-01-22"
+          "2027-01-22",
+          "2027-01-23"
         ],
-        "checkedAt": "2026-12-24T19:30:19.540Z"
+        "checkedAt": "2026-12-25T19:18:17.010Z"
       },
-      "lastSuccessfulAt": "2026-12-24T19:30:19.540Z",
-      "eventCount": 26
+      "lastSuccessfulAt": "2026-12-25T19:18:17.010Z",
+      "eventCount": 27
     },
     {
       "id": "civic-joy-fund",
@@ -570,7 +565,6 @@
   ],
   "coverage": {
     "dates": [
-      "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
@@ -599,1104 +593,11 @@
       "2027-01-19",
       "2027-01-20",
       "2027-01-21",
-      "2027-01-22"
+      "2027-01-22",
+      "2027-01-23"
     ]
   },
   "events": [
-    {
-      "id": "market-ferry-plaza:ferry-plaza-2026-12-24-10-00",
-      "title": "Ferry Plaza Farmers Market",
-      "startAt": "2026-12-24T10:00:00-08:00",
-      "endAt": "2026-12-24T14:00:00-08:00",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "market-ferry-plaza",
-        "name": "Ferry Plaza Farmers Market — Foodwise",
-        "url": "https://foodwise.org/markets/ferry-plaza-farmers-market/"
-      },
-      "curation": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.3923704,
-            37.7952753
-          ]
-        },
-        "properties": {
-          "name": "Ferry Plaza Farmers Market",
-          "layerType": "poi",
-          "category": "farmers-market",
-          "metadata": {
-            "address": "Ferry Building, Embarcadero and Market Streets, San Francisco, CA",
-            "scheduleSource": "https://foodwise.org/markets/ferry-plaza-farmers-market/",
-            "scheduleReviewedAt": "2026-09-11",
-            "scheduleValidThrough": "2026-12-31",
-            "coordinateSource": "https://www.openstreetmap.org/node/10651024023"
-          }
-        }
-      },
-      "description": "Weekly farmers market. Free entry; food and other purchases cost extra. Usual operator schedule, checked against the official page; confirm holiday hours and short-notice cancellations before visiting."
-    },
-    {
-      "id": "sfpl:160254-sfpl.org",
-      "title": "Tutorial: Tech Help",
-      "startAt": "2026-12-24T18:00:00Z",
-      "endAt": "2026-12-24T20:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/tutorial-tech-help"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Excelsior",
-          "layerType": "poi",
-          "metadata": {
-            "address": "4400 Mission Street San Francisco , CA 94112 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.433221,
-            37.72714
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:45191297",
-      "title": "San Francisco Ballet w/ The Nutcracker",
-      "startAt": "2026-12-24T11:00:00-08:00",
-      "endAt": "2026-12-24T15:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45191297t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "War Memorial Opera House",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco, 94102"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.419502,
-            37.779499
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:148382-sfpl.org",
-      "title": "Workshop: Breath Meditation with Don Narin",
-      "startAt": "2026-12-24T19:00:00Z",
-      "endAt": "2026-12-24T20:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/workshop-breath-meditation-don-narin"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Richmond/Senator Milton Marks",
-          "layerType": "poi",
-          "metadata": {
-            "address": "351 9th Avenue San Francisco , CA 94118 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.468155,
-            37.781883
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:169390-sfpl.org",
-      "title": "Storytime: For Toddlers Bilingual in Español/English",
-      "startAt": "2026-12-24T19:15:00Z",
-      "endAt": "2026-12-24T19:45:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/storytime-toddlers-bilingual-espanolenglish"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Mission",
-          "layerType": "poi",
-          "metadata": {
-            "address": "3359 24th St San Francisco , CA 94110 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.41984,
-            37.75216
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:135593-sfpl.org",
-      "title": "Storytime: For Babies",
-      "startAt": "2026-12-24T19:30:00Z",
-      "endAt": "2026-12-24T20:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/storytime-babies-0"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Ortega",
-          "layerType": "poi",
-          "metadata": {
-            "address": "3223 Ortega Street San Francisco , CA 94122 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.498025,
-            37.751258
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:167226-sfpl.org",
-      "title": "Activity: Art Studio",
-      "startAt": "2026-12-24T20:00:00Z",
-      "endAt": "2026-12-24T21:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/activity-art-studio"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Merced",
-          "layerType": "poi",
-          "metadata": {
-            "address": "155 Winston Drive San Francisco , CA 94132 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4744806,
-            37.7267834
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:163787-sfpl.org",
-      "title": "Activity: Shut Up and Write",
-      "startAt": "2026-12-24T20:30:00Z",
-      "endAt": "2026-12-24T22:30:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/activity-shut-and-write"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Glen Park",
-          "layerType": "poi",
-          "metadata": {
-            "address": "2825 Diamond Street San Francisco , CA 94131 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.434,
-            37.734
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619104",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T13:00:00-08:00",
-      "endAt": "2026-12-24T17:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619104t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44325136",
-      "title": "The Outsiders (Touring)",
-      "startAt": "2026-12-24T13:00:00-08:00",
-      "endAt": "2026-12-24T17:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44325136t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Orpheum Theatre-San Francisco",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco, 94102"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.419502,
-            37.779499
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:165683-sfpl.org",
-      "title": "Activity: Drive-In Movie – Frozen 2",
-      "startAt": "2026-12-24T22:00:00Z",
-      "endAt": "2026-12-25T00:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/activity-drive-movie-frozen-2"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Portola",
-          "layerType": "poi",
-          "metadata": {
-            "address": "380 Bacon Street San Francisco , CA 94134 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.406516,
-            37.72706
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:133090-sfpl.org",
-      "title": "Activity: Wild Goose Qigong",
-      "startAt": "2026-12-24T22:00:00Z",
-      "endAt": "2026-12-24T23:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/activity-wild-goose-qigong"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Presidio",
-          "layerType": "poi",
-          "metadata": {
-            "address": "3150 Sacramento Street San Francisco , CA 94115 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.444881,
-            37.788882
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619140",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T14:00:00-08:00",
-      "endAt": "2026-12-24T18:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619140t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619096",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T15:00:00-08:00",
-      "endAt": "2026-12-24T19:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619096t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44350705",
-      "title": "SF Gay Men's Chorus Holiday Spectacular: Home for the Holidays - 3pm",
-      "startAt": "2026-12-24T15:00:00-08:00",
-      "endAt": "2026-12-24T19:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44350705t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "The Castro Theatre",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco, 94114"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.434696,
-            37.762013
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:139073-sfpl.org",
-      "title": "Activity: Snack Trials",
-      "startAt": "2026-12-25T00:00:00Z",
-      "endAt": "2026-12-25T01:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/activity-snack-trials"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Main Library",
-          "layerType": "poi",
-          "metadata": {
-            "address": "100 Larkin Street San Francisco , CA 94102 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.415771,
-            37.779081
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619056",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T16:00:00-08:00",
-      "endAt": "2026-12-24T20:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619056t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:45267195",
-      "title": "San Francisco Ballet",
-      "startAt": "2026-12-24T16:00:00-08:00",
-      "endAt": "2026-12-24T20:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040878047n"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "War Memorial Opera House",
-          "layerType": "poi",
-          "metadata": {
-            "address": "301 Van Ness Ave, San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.42067,
-            37.77849
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:45191310",
-      "title": "San Francisco Ballet w/ The Nutcracker",
-      "startAt": "2026-12-24T16:00:00-08:00",
-      "endAt": "2026-12-24T20:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45191310t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "War Memorial Opera House",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco, 94102"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.419502,
-            37.779499
-          ]
-        }
-      }
-    },
-    {
-      "id": "sfpl:161452-sfpl.org",
-      "title": "Workshop: Recording Studio Orientation",
-      "startAt": "2026-12-25T00:00:00Z",
-      "endAt": "2026-12-25T01:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2026/12/24/workshop-recording-studio-orientation"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Main Library",
-          "layerType": "poi",
-          "metadata": {
-            "address": "100 Larkin Street San Francisco , CA 94102 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.415771,
-            37.779081
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44860693",
-      "title": "Ariel Elias: San Francisco, CA (Kung Pao Kosher)",
-      "startAt": "2026-12-24T17:00:00-08:00",
-      "endAt": "2026-12-24T21:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109035330n"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Imperial Palace",
-          "layerType": "poi",
-          "metadata": {
-            "address": "818 Washington St, San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4068959,
-            37.7951833
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619068",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T17:00:00-08:00",
-      "endAt": "2026-12-24T21:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619068t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44352723",
-      "title": "SF Gay Men's Chorus Holiday Spectacular: Home for the Holidays - 530pm",
-      "startAt": "2026-12-24T17:30:00-08:00",
-      "endAt": "2026-12-24T21:30:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44352723t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "The Castro Theatre",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco, 94114"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.434696,
-            37.762013
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619059",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T18:00:00-08:00",
-      "endAt": "2026-12-24T22:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619059t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619048",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T19:00:00-08:00",
-      "endAt": "2026-12-24T23:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619048t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44732712",
-      "title": "Oakland Interfaith Gospel Choir",
-      "startAt": "2026-12-24T19:00:00-08:00",
-      "endAt": "2026-12-24T23:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44732712t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Great American Music Hall",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco, 94109"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.421204,
-            37.793301
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619054",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T20:00:00-08:00",
-      "endAt": "2026-12-25T00:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619054t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:43950460",
-      "title": "Private Event - Christmas Eve with Y2K",
-      "startAt": "2026-12-24T20:00:00-08:00",
-      "endAt": "2026-12-25T00:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F108716559n"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "San Francisco - Private Party",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.41942,
-            37.77493
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44307400",
-      "title": "San Francisco Gay Men's Chorus",
-      "startAt": "2026-12-24T20:00:00-08:00",
-      "endAt": "2026-12-25T00:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040063660n"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "The Castro Theatre",
-          "layerType": "poi",
-          "metadata": {
-            "address": "429 Castro St, San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4347591,
-            37.7620333
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44352735",
-      "title": "SF Gay Men's Chorus Holiday Spectacular: Home for the Holidays - 8pm",
-      "startAt": "2026-12-24T20:00:00-08:00",
-      "endAt": "2026-12-25T00:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44352735t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "The Castro Theatre",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco, 94114"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.434696,
-            37.762013
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44860692",
-      "title": "Ariel Elias: San Francisco, CA (Kung Pao Kosher)",
-      "startAt": "2026-12-24T20:30:00-08:00",
-      "endAt": "2026-12-25T00:30:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109035348n"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Imperial Palace",
-          "layerType": "poi",
-          "metadata": {
-            "address": "818 Washington St, San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4068959,
-            37.7951833
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:42619026",
-      "title": "Frosty's",
-      "startAt": "2026-12-24T21:00:00-08:00",
-      "endAt": "2026-12-25T01:00:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F42619026t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Frosty's",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4484231,
-            37.8029308
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44577818",
-      "title": "Oakland Interfaith Gospel Choir",
-      "startAt": "2026-12-24T21:30:00-08:00",
-      "endAt": "2026-12-25T01:30:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040274307n"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Great American Music Hall",
-          "layerType": "poi",
-          "metadata": {
-            "address": "859 O'farrell St, San Francisco"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.4188778,
-            37.7849611
-          ]
-        }
-      }
-    },
-    {
-      "id": "sf-chronicle:44732719",
-      "title": "Oakland Interfaith Gospel Choir",
-      "startAt": "2026-12-24T21:30:00-08:00",
-      "endAt": "2026-12-25T01:30:00-08:00",
-      "cost": {
-        "label": "Cost not listed",
-        "isFree": false
-      },
-      "source": {
-        "id": "sf-chronicle",
-        "name": "San Francisco Chronicle",
-        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44732719t"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Great American Music Hall",
-          "layerType": "poi",
-          "metadata": {
-            "address": "San Francisco, 94109"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.421204,
-            37.793301
-          ]
-        }
-      }
-    },
     {
       "id": "sf-chronicle:42619031",
       "title": "Frosty's",
@@ -20522,38 +19423,6 @@
       }
     },
     {
-      "id": "sfpl:161045-sfpl.org",
-      "title": "Storytime: For Toddlers",
-      "startAt": "2027-01-05T19:00:00Z",
-      "endAt": "2027-01-05T19:30:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2027/01/05/storytime-toddlers-3"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Glen Park",
-          "layerType": "poi",
-          "metadata": {
-            "address": "2825 Diamond Street San Francisco , CA 94131 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.434,
-            37.734
-          ]
-        }
-      }
-    },
-    {
       "id": "sfpl:162554-sfpl.org",
       "title": "Storytime: For Toddlers",
       "startAt": "2027-01-05T19:00:00Z",
@@ -31155,38 +30024,6 @@
       }
     },
     {
-      "id": "sfpl:177044-sfpl.org",
-      "title": "Tutorial: Tech Drop-In",
-      "startAt": "2027-01-11T20:00:00Z",
-      "endAt": "2027-01-11T22:00:00Z",
-      "cost": {
-        "label": "Free",
-        "isFree": true
-      },
-      "source": {
-        "id": "sfpl",
-        "name": "San Francisco Public Library",
-        "url": "https://sfpl.org/events/2027/01/11/tutorial-tech-drop-0"
-      },
-      "curation": {
-        "type": "Feature",
-        "properties": {
-          "name": "Bernal Heights",
-          "layerType": "poi",
-          "metadata": {
-            "address": "500 Cortland Avenue San Francisco , CA 94110 United States"
-          }
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -122.416054,
-            37.738922
-          ]
-        }
-      }
-    },
-    {
       "id": "sfpl:165753-sfpl.org",
       "title": "Workshop: TBBC Writer's Salon",
       "startAt": "2027-01-11T20:00:00Z",
@@ -32655,6 +31492,38 @@
           "coordinates": [
             -122.39117,
             37.732614
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:150518-sfpl.org",
+      "title": "Storytime: For Toddlers",
+      "startAt": "2027-01-12T19:00:00Z",
+      "endAt": "2027-01-12T19:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/12/storytime-toddlers-0"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Eureka Valley/Harvey Milk Memorial",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1 Jose Sarria Court San Francisco , CA 94114 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4318162,
+            37.7640815
           ]
         }
       }
@@ -48921,6 +47790,2857 @@
           "coordinates": [
             -122.414217,
             37.802909
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:170655-sfpl.org",
+      "title": "Activity: Wild Goose Qigong with Chunfu Cai",
+      "startAt": "2027-01-23T16:30:00Z",
+      "endAt": "2027-01-23T17:15:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-wild-goose-qigong-chunfu-cai"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Marina",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1890 Chestnut Street San Francisco , CA 94123 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.434,
+            37.8013
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:174387-sfpl.org",
+      "title": "Activity: Gentle Yoga with Daniela",
+      "startAt": "2027-01-23T18:00:00Z",
+      "endAt": "2027-01-23T19:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-gentle-yoga-daniela"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Mission Bay",
+          "layerType": "poi",
+          "metadata": {
+            "address": "960 4th Street San Francisco , CA 94158 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.393,
+            37.7753
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:156139-sfpl.org",
+      "title": "Activity: Tiny Art Contest",
+      "startAt": "2027-01-23T18:00:00Z",
+      "endAt": "2027-01-23T19:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-tiny-art-contest"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Sunset",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1305 18th Avenue San Francisco , CA 94122 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.476292,
+            37.763385
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44725118",
+      "title": "Exploratorium Girl Scout Day",
+      "startAt": "2027-01-23T10:00:00-08:00",
+      "endAt": "2027-01-23T17:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false,
+        "hasExplicitPrice": true
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F3856264"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Pier 15",
+          "layerType": "poi",
+          "metadata": {
+            "address": "The Embarcadero, San Francisco, 94111"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.397348,
+            37.8016649
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:168804-sfpl.org",
+      "title": "Storytime: For Families",
+      "startAt": "2027-01-23T18:00:00Z",
+      "endAt": "2027-01-23T18:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/storytime-families-2"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Bernal Heights",
+          "layerType": "poi",
+          "metadata": {
+            "address": "500 Cortland Avenue San Francisco , CA 94110 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.416054,
+            37.738922
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:174722-sfpl.org",
+      "title": "Workshop: Mahjong for Beginners",
+      "startAt": "2027-01-23T18:00:00Z",
+      "endAt": "2027-01-23T20:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/workshop-mahjong-beginners"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Richmond/Senator Milton Marks",
+          "layerType": "poi",
+          "metadata": {
+            "address": "351 9th Avenue San Francisco , CA 94118 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.468155,
+            37.781883
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:174518-sfpl.org",
+      "title": "Performance: Lion Dancing with Jing Mo Athletic Association",
+      "startAt": "2027-01-23T18:15:00Z",
+      "endAt": "2027-01-23T18:45:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/performance-lion-dancing-jing-mo-athletic-association-2"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Presidio",
+          "layerType": "poi",
+          "metadata": {
+            "address": "3150 Sacramento Street San Francisco , CA 94115 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.444881,
+            37.788882
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:169202-sfpl.org",
+      "title": "Activity: A Game Called Capoeira",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-23T19:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-game-called-capoeira"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Potrero",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1616 20th Street San Francisco , CA 94107 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.397635,
+            37.760072
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:171656-sfpl.org",
+      "title": "Activity: Craft Club in American Sign Language (ASL)",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-23T19:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-craft-club-american-sign-language-asl"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Main Library",
+          "layerType": "poi",
+          "metadata": {
+            "address": "100 Larkin Street San Francisco , CA 94102 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.415771,
+            37.779081
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:157749-sfpl.org",
+      "title": "Celebration: Wikipedia's Birthday",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-24T00:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/celebration-wikipedias-birthday"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Main Library",
+          "layerType": "poi",
+          "metadata": {
+            "address": "100 Larkin Street San Francisco , CA 94102 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.415771,
+            37.779081
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:171309-sfpl.org",
+      "title": "Early Learning: Saturday Morning Playtimes",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-23T20:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/early-learning-saturday-morning-playtimes"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Glen Park",
+          "layerType": "poi",
+          "metadata": {
+            "address": "2825 Diamond Street San Francisco , CA 94131 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.434,
+            37.734
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:168339-sfpl.org",
+      "title": "Storytime: for Babies",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-23T19:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/storytime-babies"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Anza",
+          "layerType": "poi",
+          "metadata": {
+            "address": "550 37th Avenue San Francisco , CA 94121 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.497013,
+            37.778697
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:138395-sfpl.org",
+      "title": "Storytime: For Families",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-23T19:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/storytime-families"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Marina",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1890 Chestnut Street San Francisco , CA 94123 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.434,
+            37.8013
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:160188-sfpl.org",
+      "title": "Storytime: For Families",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-23T19:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/storytime-families-0"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Excelsior",
+          "layerType": "poi",
+          "metadata": {
+            "address": "4400 Mission Street San Francisco , CA 94112 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.433221,
+            37.72714
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:163068-sfpl.org",
+      "title": "Storytime: For Families",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-23T19:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/storytime-families-1"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Portola",
+          "layerType": "poi",
+          "metadata": {
+            "address": "380 Bacon Street San Francisco , CA 94134 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.406516,
+            37.72706
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:170959-sfpl.org",
+      "title": "Storytime: For Families",
+      "startAt": "2027-01-23T18:30:00Z",
+      "endAt": "2027-01-23T19:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/storytime-families-3"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Sunset",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1305 18th Avenue San Francisco , CA 94122 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.476292,
+            37.763385
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:167182-sfpl.org",
+      "title": "Activity: Gardening",
+      "startAt": "2027-01-23T19:00:00Z",
+      "endAt": "2027-01-23T20:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-gardening"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Merced",
+          "layerType": "poi",
+          "metadata": {
+            "address": "155 Winston Drive San Francisco , CA 94132 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4744806,
+            37.7267834
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:163711-sfpl.org",
+      "title": "Presentation: Art Skool with Sturdy Bridge",
+      "startAt": "2027-01-23T19:00:00Z",
+      "endAt": "2027-01-23T21:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/presentation-art-skool-sturdy-bridge"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Main Library",
+          "layerType": "poi",
+          "metadata": {
+            "address": "100 Larkin Street San Francisco , CA 94102 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.415771,
+            37.779081
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:157029-sfpl.org",
+      "title": "Social: Plant Swap",
+      "startAt": "2027-01-23T19:00:00Z",
+      "endAt": "2027-01-23T20:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/social-plant-swap"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Ortega",
+          "layerType": "poi",
+          "metadata": {
+            "address": "3223 Ortega Street San Francisco , CA 94122 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.498025,
+            37.751258
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:138993-sfpl.org",
+      "title": "Storytime: For Babies",
+      "startAt": "2027-01-23T19:00:00Z",
+      "endAt": "2027-01-23T20:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/storytime-babies-0"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Park",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1833 Page Street San Francisco , CA 94117 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.451027,
+            37.770173
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:171457-sfpl.org",
+      "title": "Performance: Lion Dancing with Jing Mo Athletic Association",
+      "startAt": "2027-01-23T19:15:00Z",
+      "endAt": "2027-01-23T19:45:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/performance-lion-dancing-jing-mo-athletic-association"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "North Beach",
+          "layerType": "poi",
+          "metadata": {
+            "address": "850 Columbus Avenue San Francisco , CA 94133 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4139637,
+            37.8025809
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:174920-sfpl.org",
+      "title": "Storytime: For Families",
+      "startAt": "2027-01-23T19:30:00Z",
+      "endAt": "2027-01-23T20:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/storytime-families-4"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Main Library",
+          "layerType": "poi",
+          "metadata": {
+            "address": "100 Larkin Street San Francisco , CA 94102 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.415771,
+            37.779081
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:162355-sfpl.org",
+      "title": "Tutorial: Tech Help",
+      "startAt": "2027-01-23T20:00:00Z",
+      "endAt": "2027-01-24T00:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/tutorial-tech-help"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "West Portal",
+          "layerType": "poi",
+          "metadata": {
+            "address": "190 Lenox Way San Francisco , CA 94127 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.466195,
+            37.741362
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:176943-sfpl.org",
+      "title": "Activity: Chess Club",
+      "startAt": "2027-01-23T21:00:00Z",
+      "endAt": "2027-01-23T23:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-chess-club"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Excelsior",
+          "layerType": "poi",
+          "metadata": {
+            "address": "4400 Mission Street San Francisco , CA 94112 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.433221,
+            37.72714
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:174393-sfpl.org",
+      "title": "Activity: Tai Chi for Beginners",
+      "startAt": "2027-01-23T21:00:00Z",
+      "endAt": "2027-01-23T22:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-tai-chi-beginners"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Mission Bay",
+          "layerType": "poi",
+          "metadata": {
+            "address": "960 4th Street San Francisco , CA 94158 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.393,
+            37.7753
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45244138",
+      "title": "SF Sketchfest Presents: The Neighborhood Listen",
+      "startAt": "2027-01-23T13:00:00-08:00",
+      "endAt": "2027-01-23T17:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45244138t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Cobb's Comedy Club",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94133"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.414217,
+            37.802909
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44808165",
+      "title": "The Wild Kratts Live!",
+      "startAt": "2027-01-23T13:00:00-08:00",
+      "endAt": "2027-01-23T17:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44808165t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Golden Gate Theater",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94102"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.419502,
+            37.779499
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:170856-sfpl.org",
+      "title": "Tutorial: Tech Help",
+      "startAt": "2027-01-23T21:00:00Z",
+      "endAt": "2027-01-24T00:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/tutorial-tech-help-0"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Sunset",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1305 18th Avenue San Francisco , CA 94122 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.476292,
+            37.763385
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:166292-sfpl.org",
+      "title": "Workshop: Cut and Paste—A Drop-in Collage Session",
+      "startAt": "2027-01-23T21:00:00Z",
+      "endAt": "2027-01-23T23:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/workshop-cut-and-paste-drop-collage-session"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Main Library",
+          "layerType": "poi",
+          "metadata": {
+            "address": "100 Larkin Street San Francisco , CA 94102 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.415771,
+            37.779081
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:171273-sfpl.org",
+      "title": "Performance: Lion Dancing with Jing Mo Athletic Association",
+      "startAt": "2027-01-23T21:30:00Z",
+      "endAt": "2027-01-23T22:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/performance-lion-dancing-jing-mo-athletic-association-3"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Golden Gate Valley",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1801 Green Street San Francisco , CA 94123 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.429035,
+            37.796852
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:165210-sfpl.org",
+      "title": "Activity: Mahjong Club",
+      "startAt": "2027-01-23T22:00:00Z",
+      "endAt": "2027-01-24T01:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-mahjong-club"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Sunset",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1305 18th Avenue San Francisco , CA 94122 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.476292,
+            37.763385
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:170197-sfpl.org",
+      "title": "Performance: Flying Angels",
+      "startAt": "2027-01-23T22:00:00Z",
+      "endAt": "2027-01-23T23:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/performance-flying-angels"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Ortega",
+          "layerType": "poi",
+          "metadata": {
+            "address": "3223 Ortega Street San Francisco , CA 94122 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.498025,
+            37.751258
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:173203-sfpl.org",
+      "title": "Presentation: An Afternoon with Cafe Ohlone",
+      "startAt": "2027-01-23T22:00:00Z",
+      "endAt": "2027-01-23T23:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/presentation-afternoon-cafe-ohlone"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Marina",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1890 Chestnut Street San Francisco , CA 94123 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.434,
+            37.8013
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:165294-sfpl.org",
+      "title": "Presentation: Photograph History, Care and Conservation",
+      "startAt": "2027-01-23T22:00:00Z",
+      "endAt": "2027-01-23T23:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/presentation-photograph-history-care-and-conservation"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Merced",
+          "layerType": "poi",
+          "metadata": {
+            "address": "155 Winston Drive San Francisco , CA 94132 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4744806,
+            37.7267834
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:168185-sfpl.org",
+      "title": "Workshop: Cricut Craft — Lunar New Year DIY Suncatchers",
+      "startAt": "2027-01-23T22:00:00Z",
+      "endAt": "2027-01-24T00:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/workshop-cricut-craft-lunar-new-year-diy-suncatchers"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Main Library",
+          "layerType": "poi",
+          "metadata": {
+            "address": "100 Larkin Street San Francisco , CA 94102 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.415771,
+            37.779081
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:162244-sfpl.org",
+      "title": "Workshop: Using Library E-Learning Resources",
+      "startAt": "2027-01-23T22:00:00Z",
+      "endAt": "2027-01-23T23:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/workshop-using-library-e-learning-resources"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Richmond/Senator Milton Marks",
+          "layerType": "poi",
+          "metadata": {
+            "address": "351 9th Avenue San Francisco , CA 94118 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.468155,
+            37.781883
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:173291-sfpl.org",
+      "title": "Workshop: Dancheong",
+      "startAt": "2027-01-23T22:30:00Z",
+      "endAt": "2027-01-24T00:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/workshop-dancheong"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Parkside",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1200 Taraval Street San Francisco , CA 94116 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.479389,
+            37.743191
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:171669-sfpl.org",
+      "title": "Performance: Lion Dancing with Jing Mo Athletic Association",
+      "startAt": "2027-01-23T22:45:00Z",
+      "endAt": "2027-01-23T23:15:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/performance-lion-dancing-jing-mo-athletic-association-0"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Eureka Valley/Harvey Milk Memorial",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1 Jose Sarria Court San Francisco , CA 94114 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4318162,
+            37.7640815
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:171486-sfpl.org",
+      "title": "Activity: Collage Art with Susana Gómez",
+      "startAt": "2027-01-23T23:00:00Z",
+      "endAt": "2027-01-24T00:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/activity-collage-art-susana-gomez"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Portola",
+          "layerType": "poi",
+          "metadata": {
+            "address": "380 Bacon Street San Francisco , CA 94134 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.406516,
+            37.72706
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:166958-sfpl.org",
+      "title": "Workshop: Recording Studio Orientation",
+      "startAt": "2027-01-23T23:00:00Z",
+      "endAt": "2027-01-24T00:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/workshop-recording-studio-orientation"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Main Library",
+          "layerType": "poi",
+          "metadata": {
+            "address": "100 Larkin Street San Francisco , CA 94102 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.415771,
+            37.779081
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45268242",
+      "title": "Doug Benson",
+      "startAt": "2027-01-23T16:00:00-08:00",
+      "endAt": "2027-01-23T20:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040919873n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Punch Line Comedy Club",
+          "layerType": "poi",
+          "metadata": {
+            "address": "444 Battery St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.400329,
+            37.795553
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45268240",
+      "title": "Doug Loves Movies",
+      "startAt": "2027-01-23T16:00:00-08:00",
+      "endAt": "2027-01-23T20:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040920314n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Punch Line Comedy Club",
+          "layerType": "poi",
+          "metadata": {
+            "address": "444 Battery St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.400329,
+            37.795553
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:172707-sfpl.org",
+      "title": "Performance: Lion Dancing with Jing Mo Athletic Association",
+      "startAt": "2027-01-24T00:00:00Z",
+      "endAt": "2027-01-24T00:30:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/performance-lion-dancing-jing-mo-athletic-association-1"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Visitacion Valley",
+          "layerType": "poi",
+          "metadata": {
+            "address": "201 Leland Avenue San Francisco , CA 94134 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.407839,
+            37.712466
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45244142",
+      "title": "SF Sketchfest Presents: Celebrity Autobiography",
+      "startAt": "2027-01-23T16:00:00-08:00",
+      "endAt": "2027-01-23T20:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45244142t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Cobb's Comedy Club",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94133"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.414217,
+            37.802909
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45244012",
+      "title": "SF Sketchfest Presents: Doug Loves Movies",
+      "startAt": "2027-01-23T16:00:00-08:00",
+      "endAt": "2027-01-23T20:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45244012t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Punch Line Comedy Club - San Francisco",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94111"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4001336,
+            37.7955085
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfpl:162651-sfpl.org",
+      "title": "Social: Family Game Night",
+      "startAt": "2027-01-24T00:00:00Z",
+      "endAt": "2027-01-24T01:00:00Z",
+      "cost": {
+        "label": "Free",
+        "isFree": true
+      },
+      "source": {
+        "id": "sfpl",
+        "name": "San Francisco Public Library",
+        "url": "https://sfpl.org/events/2027/01/23/social-family-game-night"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Bernal Heights",
+          "layerType": "poi",
+          "metadata": {
+            "address": "500 Cortland Avenue San Francisco , CA 94110 United States"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.416054,
+            37.738922
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45102031",
+      "title": "USF Dons Mens Basketball vs. Pepperdine Waves Mens Basketball",
+      "startAt": "2027-01-23T16:00:00-08:00",
+      "endAt": "2027-01-23T20:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45102031t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "War Memorial Gymnasium",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94117"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.444,
+            37.770599
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45473530",
+      "title": "The Wild Kratts Live! (All attendees require a ticket, including children in laps)",
+      "startAt": "2027-01-23T17:00:00-08:00",
+      "endAt": "2027-01-23T21:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45473530t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Golden Gate Theater",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94102"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.419502,
+            37.779499
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:43577559",
+      "title": "Jeff Arcuri",
+      "startAt": "2027-01-23T18:00:00-08:00",
+      "endAt": "2027-01-23T22:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1039432963n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Masonic",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1111 California St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4129823,
+            37.791198
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:43585778",
+      "title": "Jeff Arcuri: The Road Trip Tour",
+      "startAt": "2027-01-23T18:00:00-08:00",
+      "endAt": "2027-01-23T22:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F43585778t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Masonic",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94108"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.413293,
+            37.791419
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45368912",
+      "title": "Speed Dating Beyond Small Talk | SF Bay Area | Tantra Speed Date®",
+      "startAt": "2027-01-23T18:00:00-08:00",
+      "endAt": "2027-01-23T21:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false,
+        "hasExplicitPrice": true
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F3947299"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Yoga Studio",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1694 Union Street, San Francisco, 94123"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4271586,
+            37.7982863
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45043287",
+      "title": "Claybrook",
+      "startAt": "2027-01-23T18:30:00-08:00",
+      "endAt": "2027-01-23T22:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040742227n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Bill Graham Civic Auditorium",
+          "layerType": "poi",
+          "metadata": {
+            "address": "99 Grove St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4173447,
+            37.7781454
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45043288",
+      "title": "Dr. Ushuu",
+      "startAt": "2027-01-23T18:30:00-08:00",
+      "endAt": "2027-01-23T22:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040742733n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Bill Graham Civic Auditorium",
+          "layerType": "poi",
+          "metadata": {
+            "address": "99 Grove St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4173447,
+            37.7781454
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45022874",
+      "title": "Kill The Noise",
+      "startAt": "2027-01-23T18:30:00-08:00",
+      "endAt": "2027-01-23T22:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040740147n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Bill Graham Civic Auditorium",
+          "layerType": "poi",
+          "metadata": {
+            "address": "99 Grove St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4173447,
+            37.7781454
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45059739",
+      "title": "Tape B (18+)",
+      "startAt": "2027-01-23T18:30:00-08:00",
+      "endAt": "2027-01-23T22:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45059739t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Bill Graham Civic Auditorium",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94102"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.417473,
+            37.778479
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45009873",
+      "title": "Anthony Green",
+      "startAt": "2027-01-23T19:00:00-08:00",
+      "endAt": "2027-01-23T23:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109084812n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Castro Theatre",
+          "layerType": "poi",
+          "metadata": {
+            "address": "429 Castro St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4347591,
+            37.7620333
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45400739",
+      "title": "Atsuko Okatsuka: Atsuko Runs Her Hour in SF Before Taping It For Her Special",
+      "startAt": "2027-01-23T19:00:00-08:00",
+      "endAt": "2027-01-23T23:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45400739t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Swedish American Hall",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94114"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.430607,
+            37.76675
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45018379",
+      "title": "Getter",
+      "startAt": "2027-01-23T19:00:00-08:00",
+      "endAt": "2027-01-23T23:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109088904n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Bill Graham Civic Auditorium",
+          "layerType": "poi",
+          "metadata": {
+            "address": "99 Grove St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4173447,
+            37.7781454
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44696079",
+      "title": "Paco Versailles",
+      "startAt": "2027-01-23T19:00:00-08:00",
+      "endAt": "2027-01-23T23:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F108970452n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Fillmore",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1805 Geary Blvd, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.433072,
+            37.783926
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45244165",
+      "title": "SF Sketchfest Presents: Celebrity Autobiography",
+      "startAt": "2027-01-23T19:00:00-08:00",
+      "endAt": "2027-01-23T23:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45244165t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Cobb's Comedy Club",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94133"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.414217,
+            37.802909
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45013822",
+      "title": "Tape B",
+      "startAt": "2027-01-23T19:00:00-08:00",
+      "endAt": "2027-01-23T23:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109086170n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Bill Graham Civic Auditorium",
+          "layerType": "poi",
+          "metadata": {
+            "address": "99 Grove St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4173447,
+            37.7781454
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44908239",
+      "title": "The Brothers Comatose",
+      "startAt": "2027-01-23T19:00:00-08:00",
+      "endAt": "2027-01-23T23:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109059144n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Independent",
+          "layerType": "poi",
+          "metadata": {
+            "address": "628 Divisadero St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4376002,
+            37.7755318
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45244032",
+      "title": "The SF Sketchfest Dozen",
+      "startAt": "2027-01-23T19:00:00-08:00",
+      "endAt": "2027-01-23T23:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45244032t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Punch Line Comedy Club - San Francisco",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94111"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4001336,
+            37.7955085
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:43814726",
+      "title": "Eliane Elias",
+      "startAt": "2027-01-23T19:30:00-08:00",
+      "endAt": "2027-01-23T23:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F108668582n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "SFJAZZ Center",
+          "layerType": "poi",
+          "metadata": {
+            "address": "201 Franklin St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4213455,
+            37.7763853
+          ]
+        }
+      }
+    },
+    {
+      "id": "mission-local:885007",
+      "title": "Red Poppy Art House: Banda Sin Nombre",
+      "startAt": "2027-01-23T19:30:00-08:00",
+      "endAt": "2027-01-23T21:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "mission-local",
+        "name": "Mission Local",
+        "url": "https://missionlocal.org/event/red-poppy-art-house-banda-sin-nombre/"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Red Poppy Art House",
+          "layerType": "poi",
+          "metadata": {
+            "address": "2698 Folsom St, San Francisco, CA, 94110"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4145376,
+            37.7542156
+          ]
+        }
+      },
+      "imageUrl": "https://i0.wp.com/missionlocal.org/wp-content/uploads/2026/11/1212.jpg?fit=300%2C219&ssl=1"
+    },
+    {
+      "id": "sf-chronicle:44250203",
+      "title": "fakemink",
+      "startAt": "2027-01-23T20:00:00-08:00",
+      "endAt": "2027-01-24T00:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44250203t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Warfield",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94102"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.419502,
+            37.779499
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44722525",
+      "title": "fakemink",
+      "startAt": "2027-01-23T20:00:00-08:00",
+      "endAt": "2027-01-24T00:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040462828n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Warfield",
+          "layerType": "poi",
+          "metadata": {
+            "address": "982 Market St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.410428,
+            37.7826737
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44737206",
+      "title": "Paco Versailles: The Azúcar Tour 2027",
+      "startAt": "2027-01-23T20:00:00-08:00",
+      "endAt": "2027-01-24T00:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44737206t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Fillmore",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94115"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4332936,
+            37.7842392
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45043430",
+      "title": "Portugal. The Man",
+      "startAt": "2027-01-23T20:00:00-08:00",
+      "endAt": "2027-01-24T00:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040735427n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Castro Theatre",
+          "layerType": "poi",
+          "metadata": {
+            "address": "429 Castro St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4347591,
+            37.7620333
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45059863",
+      "title": "Portugal. The Man: IN THE MOUNTAIN IN THE CLOUD - 15 Year Anniversary",
+      "startAt": "2027-01-23T20:00:00-08:00",
+      "endAt": "2027-01-24T00:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45059863t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Castro Theatre",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94114"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.434696,
+            37.762013
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44810168",
+      "title": "Rent",
+      "startAt": "2027-01-23T20:00:00-08:00",
+      "endAt": "2027-01-24T00:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44810168t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "San Francisco Playhouse",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94102"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.419502,
+            37.779499
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44843775",
+      "title": "44phantom",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44843775t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Brick and Mortar Music Hall",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94103"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.420282,
+            37.769739
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44859732",
+      "title": "44phantom",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040593719n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Brick & Mortar Music Hall",
+          "layerType": "poi",
+          "metadata": {
+            "address": "1710 Mission St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.420421,
+            37.769711
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44981795",
+      "title": "Anthony Arya",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109078162n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Ada at the Conservatory of Music",
+          "layerType": "poi",
+          "metadata": {
+            "address": "200 Van Ness Ave, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.41942,
+            37.77493
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45356723",
+      "title": "Club 90's Presents Glee Night (18 and Over)",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45356723t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Regency Ballroom",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94109"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.421204,
+            37.793301
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45206715",
+      "title": "House Party Rave",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45206715t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "August Hall",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94102"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.409598,
+            37.787571
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45093785",
+      "title": "Nathan Temby",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109112451n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Johnny Foley's Irish House",
+          "layerType": "poi",
+          "metadata": {
+            "address": "243 O'Farrell St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.40884,
+            37.78628
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:43782771",
+      "title": "Pete Floyd",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F43782771t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Chapel",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94110"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.415298,
+            37.749599
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:43851557",
+      "title": "Pete Floyd",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1039650921n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Chapel",
+          "layerType": "poi",
+          "metadata": {
+            "address": "777 Valencia St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4212468,
+            37.760512
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:44906881",
+      "title": "The Brothers Comatose",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F44906881t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Independent",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94117"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4378,
+            37.7755
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45176005",
+      "title": "Thug Shells",
+      "startAt": "2027-01-23T21:00:00-08:00",
+      "endAt": "2027-01-24T01:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040831077n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Great Northern",
+          "layerType": "poi",
+          "metadata": {
+            "address": "119 Utah St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.406922,
+            37.767456
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45400743",
+      "title": "Atsuko Okatsuka: Atsuko Runs Her Hour in SF Before Taping It For Her Special",
+      "startAt": "2027-01-23T21:30:00-08:00",
+      "endAt": "2027-01-24T01:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45400743t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Swedish American Hall",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94114"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.430607,
+            37.76675
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45244780",
+      "title": "Dos Bandoleros",
+      "startAt": "2027-01-23T21:30:00-08:00",
+      "endAt": "2027-01-24T01:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109162456n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "111 Minna Gallery",
+          "layerType": "poi",
+          "metadata": {
+            "address": "111 Minna St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.3994925,
+            37.7873438
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:43590076",
+      "title": "Jeff Arcuri: The Road Trip Tour",
+      "startAt": "2027-01-23T21:30:00-08:00",
+      "endAt": "2027-01-24T01:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F43590076t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "The Masonic",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94108"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.413293,
+            37.791419
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45171876",
+      "title": "Sonamó: Euronight Party 2027",
+      "startAt": "2027-01-23T21:30:00-08:00",
+      "endAt": "2027-01-24T01:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109137414n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "111 Minna Gallery",
+          "layerType": "poi",
+          "metadata": {
+            "address": "111 Minna St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.3994925,
+            37.7873438
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45244160",
+      "title": "The SF Sketchfest Dozen",
+      "startAt": "2027-01-23T21:30:00-08:00",
+      "endAt": "2027-01-24T01:30:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45244160t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Punch Line Comedy Club - San Francisco",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94111"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4001336,
+            37.7955085
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45266319",
+      "title": "Janeane Garofalo",
+      "startAt": "2027-01-23T21:45:00-08:00",
+      "endAt": "2027-01-24T01:45:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F1040920808n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Cobb's Comedy Club",
+          "layerType": "poi",
+          "metadata": {
+            "address": "915 Columbus Ave, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.414217,
+            37.802909
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45244140",
+      "title": "SF Sketchfest Presents: Janeane Garofalo",
+      "startAt": "2027-01-23T21:45:00-08:00",
+      "endAt": "2027-01-24T01:45:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F45244140t"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Cobb's Comedy Club",
+          "layerType": "poi",
+          "metadata": {
+            "address": "San Francisco, 94133"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.414217,
+            37.802909
+          ]
+        }
+      }
+    },
+    {
+      "id": "sf-chronicle:45211279",
+      "title": "YUNG BAE",
+      "startAt": "2027-01-23T22:00:00-08:00",
+      "endAt": "2027-01-24T02:00:00-08:00",
+      "cost": {
+        "label": "Cost not listed",
+        "isFree": false
+      },
+      "source": {
+        "id": "sf-chronicle",
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/entertainment/events/?_evDiscoveryPath=%2Fevent%2F109150510n"
+      },
+      "curation": {
+        "type": "Feature",
+        "properties": {
+          "name": "Audio SF",
+          "layerType": "poi",
+          "metadata": {
+            "address": "316 11th St, San Francisco"
+          }
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -122.4137765,
+            37.7714327
           ]
         }
       }
